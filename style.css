@@ -1,0 +1,369 @@
+/* Import Google Fonts for better typography */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* --- General Styling & Colors (WHITE, YELLOW, BEIGE) --- */
+:root {
+    /* Colors Palette */
+    --color-primary: #FFD700; /* Kuning Cerah (Aksen utama) */
+    --color-secondary: #F0E68C; /* Kuning Pucat/Beige (Latar belakang elemen besar) */
+    --color-background-light: #FFFFFF; /* Putih Bersih (Latar belakang utama) */
+    --color-background-beige: #F8F8FF; /* Beige Terang/Krem */
+    --color-text-dark: #333333; /* Abu-abu gelap (Teks utama) */
+    --color-text-light: #FFFFFF; /* Putih (Teks di latar kuning) */
+    --color-border: #E0E0E0; /* Abu-abu terang untuk border */
+    
+    /* VARIABEL LOGO DITAMBAHKAN */
+    --color-logo-orange: #FF4500; /* OrangeRed, disesuaikan agar konsisten */
+    --color-logo-hitam: #000000; /* Hitam Murni */
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--color-text-dark);
+    background-color: var(--color-background-light);
+}
+
+/* --- Navbar Styling --- */
+.custom-navbar {
+    background-color: var(--color-background-light); /* PUTIH untuk navbar */
+    border-bottom: 3px solid var(--color-primary); /* Aksen Kuning di bawah */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    z-index: 1020;
+}
+
+.custom-logo {
+    display: inline-block;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+/* Styling untuk kata 'Pine' */
+.logo-orange {
+    color: var(--color-logo-orange) !important; /* Menggunakan variabel ORANGE */
+    padding: 0;
+    margin: 0;
+}
+
+/* Styling untuk kata 'People' */
+.logo-hitam {
+    color: var(--color-logo-hitam) !important; /* Menggunakan variabel HITAM */
+    padding: 0;
+    margin: 0;
+}
+
+.custom-nav-link {
+    color: var(--color-text-dark) !important;
+    margin: 0 10px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.custom-nav-link:hover,
+.custom-nav-link.active {
+    color: var(--color-text-dark) !important;
+    background-color: var(--color-primary); /* Latar belakang KUNING saat hover/active */
+    border-radius: 4px;
+    padding: 8px 12px !important;
+}
+
+.navbar-toggler {
+    border-color: var(--color-text-dark) !important;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2851, 51, 51, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+
+/* --- Carousel (Hero Section) Styling --- */
+.custom-carousel-slide {
+    height: 450px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: var(--color-secondary) !important; 
+}
+
+.custom-carousel-slide .container,
+.custom-carousel-slide .row {
+    height: 100%;
+}
+
+.custom-carousel-image {
+    /* Dihapus: max-height: 50%; width: auto; max-width: 50%; */
+    max-height: 100%; /* Memastikan gambar mengisi ruang vertikal */
+    width: auto;
+    max-width: 100%; 
+    object-fit: contain; 
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* MENGHAPUS STYLE BERMASALAH: custom-carousel-image-one Dihapus */
+/* Ganti dengan styling yang lebih umum dan disempurnakan di bawah */
+
+/* Styling untuk gambar di slide 1 (logo) */
+.custom-carousel-image-one {
+    /* Dihapus: max-height: 50%; max-width: 50%; */
+    max-height: 50%; 
+    width: auto;
+    max-width: 50%; /* Batasi sedikit agar tidak terlalu lebar */
+    object-fit: contain; 
+    border: none;
+   
+}
+
+.custom-carousel-image-small { 
+    max-width: 100%;
+    max-height: 100%; 
+    object-fit: contain; 
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.custom-carousel-title {
+    color: var(--color-text-dark) !important; 
+    font-weight: 700;
+}
+
+.lead {
+    color: var(--color-text-dark) !important;
+}
+
+.carousel-control-prev-icon, .carousel-control-next-icon {
+    filter: invert(30%);
+}
+.carousel-indicators button {
+    background-color: var(--color-text-dark) !important;
+}
+.carousel-indicators .active {
+    background-color: var(--color-primary) !important;
+}
+
+@media (max-width: 767.98px) {
+    .custom-carousel-slide {
+        height: 300px;
+    }
+    .custom-carousel-image, .custom-carousel-image-small, .custom-carousel-image-one {
+        display: none; /* Sembunyikan semua gambar di HP */
+    }
+    .text-content {
+        text-align: center !important; 
+    }
+}
+
+
+/* --- Content Section 1 Styling (Latar Belakang Proyek) --- */
+.content-section-1 {
+    background-color: var(--color-background-light); /* PUTIH */
+    padding: 60px 0;
+    margin-top: 50px; 
+    border-bottom: 1px solid var(--color-border);
+}
+
+.custom-content-text {
+    text-align: justify; /* Teks Rata Kanan dan Kiri */
+    margin-bottom: 15px;
+}
+
+.image-container-latar {
+    width: 150px; 
+    height: 150px;
+    border: 3px solid var(--color-primary); 
+    border-radius: 8px;
+    overflow: hidden; 
+    flex-shrink: 0;
+}
+
+.custom-latar-image {
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    display: block;
+}
+
+.custom-content-title {
+    color: var(--color-text-dark);
+    font-weight: 700;
+}
+
+
+/* --- US Section Styling (Tim Kami) --- */
+.us-section {
+    background-color: var(--color-background-beige); 
+    padding: 60px 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.custom-us-card {
+    border: 1px solid var(--color-border);
+    background-color: var(--color-background-light); 
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+
+.custom-us-card:hover {
+    border-color: var(--color-primary); 
+    transform: translateY(-5px);
+}
+
+.custom-us-img {
+    width: 100px; 
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%; 
+    margin: 20px auto 10px auto; 
+    border: 3px solid var(--color-primary); 
+}
+
+.custom-us-ceo {
+    width: 120px;
+    height: 120px;
+    border-width: 5px;
+}
+
+.us-divider {
+    width: 4px;
+    height: 50px;
+    background-color: var(--color-primary);
+    border-radius: 2px;
+}
+
+
+/* --- Product Grid Section Styling --- */
+.product-grid-section {
+    background-color: var(--color-background-light); 
+    padding: 60px 0;
+}
+
+.custom-product-card {
+    border: 1px solid var(--color-border);
+    background-color: var(--color-background-light); 
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    transition: all 0.2s ease-in-out;
+}
+
+.custom-product-card:hover {
+    border-color: var(--color-primary); 
+    box-shadow: 0 6px 15px rgba(255, 215, 0, 0.3); 
+    transform: translateY(-5px);
+}
+
+.custom-product-image-container {
+    height: 180px; 
+    overflow: hidden;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.custom-product-card .card-img-top {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; 
+}
+
+.custom-product-name {
+    color: var(--color-text-dark);
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.custom-detail-button {
+    background-color: var(--color-primary);
+    color: var(--color-text-dark);
+    font-weight: 600;
+    border: none;
+    transition: background-color 0.2s;
+}
+
+.custom-detail-button:hover {
+    background-color: #f7ca00; 
+    color: var(--color-text-dark);
+}
+
+/* --- Footer Styling (Multi-Kolom) --- */
+.custom-footer {
+    background-color: var(--color-background-light); /* PUTIH */
+    color: var(--color-text-dark);
+    border-top: 3px solid var(--color-primary); /* Aksen Kuning */
+    font-size: 0.9rem;
+}
+
+.footer-col {
+    padding-bottom: 20px;
+}
+
+.footer-logo-placeholder {
+    width: 30px;
+    height: 30px;
+    background-color: var(--color-primary); 
+    border-radius: 50%;
+}
+
+.custom-logo-text {
+    font-weight: 700;
+    color: var(--color-text-dark);
+}
+
+.footer-title {
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--color-text-dark); /* Judul Hitam */
+    margin-bottom: 1rem;
+}
+
+.footer-list li {
+    margin-bottom: 8px;
+}
+
+.footer-link, .footer-location, .footer-location-small {
+    color: var(--color-text-dark); 
+    text-decoration: none;
+    transition: color 0.2s;
+    font-size: 0.9rem;
+}
+
+.footer-link:hover {
+    color: var(--color-primary); /* Hover Kuning */
+}
+
+.footer-link i {
+    width: 15px; 
+    margin-right: 5px;
+    color: var(--color-primary); /* Ikon berwarna Kuning */
+}
+
+.footer-hr {
+    border-top: 1px solid var(--color-border);
+    opacity: 0.5;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.footer-copyright {
+    font-size: 0.75rem;
+    color: #6c757d; 
+}
+
+/* KODE PERBAIKAN LOGO FOOTER */
+.logo-pine-footer {
+    max-width: 150px;
+    /* Menghapus margin-top negatif agar logo sejajar dengan atas kolom */
+    /* margin-top: -40px; <-- DIHAPUS */
+    margin-top: -45px; 
+}
+/* --- Styling untuk Foto Grup Organisasi (us.html) --- */
+.group-photo-section {
+    padding-top: 0; /* Memberi sedikit jarak dari navbar */
+    padding-bottom: 0; /* Jarak antara foto grup dan hirarki */
+    background-color: var(--color-background-light); /* Latar belakang putih */
+}
+
+.group-photo-img {
+    height: 800px; /* Tinggi tetap untuk foto grup (sesuaikan sesuai kebutuhan) */
+    object-fit: cover; /* Memastikan gambar mengisi area tanpa distorsi (akan terpotong jika rasio tidak pas) */
+    display: block;
+}
